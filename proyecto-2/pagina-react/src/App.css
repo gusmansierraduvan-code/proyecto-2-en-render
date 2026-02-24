@@ -1,0 +1,54 @@
+/* Navbar general usando colores de Bootstrap */
+nav {
+  background-color: #343a40;  /* bg-dark */
+  padding: 0.75rem 2rem;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  border-radius: 0.25rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Todos los links estilo Bootstrap */
+nav a {
+  color: #f8f9fa;       /* text-light */
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.25rem;
+  transition: all 0.3s ease;
+}
+
+/* Separadores entre links */
+nav a:not(:last-child)::after {
+  content: "|";
+  margin-left: 0.5rem;
+  color: #adb5bd;   /* gris de Bootstrap */
+}
+
+/* Hover: efecto Bootstrap */
+nav a:hover {
+  background-color: #0d6efd;   /* btn-primary */
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Active: si quieres marcar un link */
+nav a.active, nav a.active:hover {
+  background-color: #198754;   /* btn-success */
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 0 8px #198754aa;
+}
+
+/* Responsive: en móviles quitamos los separadores */
+@media (max-width: 576px) {
+  nav a:not(:last-child)::after {
+    content: "";
+    margin: 0;
+  }
+}
